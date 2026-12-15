@@ -1,0 +1,20 @@
+{
+  "name": "generator-koda-za-ips-placanje",
+  "displayName": "Generator koda za IPS plaćanje",
+  "version": "1.0.0",
+  "description": "Generator koda za IPS plaćanje – od PDF-a ili screenshota računa (uplatnice) napravi NBS IPS QR kod koji skeniraš u mobilnom bankarstvu i platiš. Koristi se na sopstvenu odgovornost: pre plaćanja uvek proveri podatke u aplikaciji banke.",
+  "author": {
+    "name": "Miloš Marčeta",
+    "email": "marcetam@marcetam.net"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ips",
+    "qr",
+    "nbs",
+    "uplatnica",
+    "placanje",
+    "srbija",
+    "racun"
+  ]
+}
